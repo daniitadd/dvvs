@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog Project</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container-h">
+      <h1><a href="/">My Blog</a></h1>
+      <nav><a href="/create">Створити пост</a></nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <%- body %>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">&copy; <%= new Date().getFullYear() %> My Blog</div>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,31 @@
+<section>
+  <h2>Всі пости</h2>
+
+  <% if (!posts || posts.length===0) { %>
+    <p>Постів ще немає. <a href="/create">Створи перший</a>.</p>
+    <% } else { %>
+      <ul class="posts-list">
+        <% posts.forEach(function(post) { %>
+          <li class="post-item">
+            <h3>
+              <%= post.title %>
+            </h3>
+            <p class="meta">Автор: <strong>
+                <%= post.author %>
+              </strong> — <small>
+                <%= post.createdAt.toLocaleString() %>
+              </small></p>
+            <p>
+              <%= post.description %>
+            </p>
+            <div class="post-actions">
+              <a class="btn btn-r" href="/edit/<%= post._id %>">Редагувати</a>
+              <form action="/delete/<%= post._id %>" method="post" onsubmit="return confirm('Видалити пост?');">
+                <button class="btn btn-danger" type="submit">Видалити</button>
+              </form>
+            </div>
+          </li>
+          <% }) %>
+      </ul>
+      <% } %>
+</section>

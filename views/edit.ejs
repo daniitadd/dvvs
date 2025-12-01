@@ -1,0 +1,16 @@
+<section>
+  <h2>Редагувати пост</h2>
+  <form action="/edit/<%= post._id %>" method="post" class="form">
+    <label>Заголовок
+      <input type="text" name="title" value="<%= post.title %>" required>
+    </label>
+    <label>Автор
+      <input type="text" name="author" value="<%= post.author %>" required>
+    </label>
+    <label>Опис
+      <textarea name="description" rows="6"><%= post.description %></textarea>
+    </label>
+    <button class="btn" type="submit">Зберегти</button>
+    <a href="/" class="btn-cancel">Скасувати</a>
+  </form>
+</section>

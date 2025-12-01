@@ -1,0 +1,18 @@
+<section>
+  <h2>Створити пост</h2>
+  <form action="/create" method="post" class="form">
+    <label>Заголовок
+      <input type="text" name="title" required>
+    </label>
+    <label>Автор
+      <input type="text" name="author" required>
+    </label>
+    <label>Опис
+      <textarea name="description" rows="6"></textarea>
+    </label>
+    <div style="display: flex; justify-content: flex-end; gap: 10px;">
+      <button class="btn" type="submit">Створити</button>
+      <a href="/" class="btn-cancel">Скасувати</a>
+    </div>
+  </form>
+</section>
